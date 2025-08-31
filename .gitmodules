@@ -1,0 +1,6 @@
+[submodule "notification-service"]
+	path = notification-service
+	url = git@github.com:iplion/notification-service.git
+[submodule "request-processor"]
+	path = request-processor
+	url = git@github.com:iplion/request-processor.git
