@@ -15,6 +15,10 @@ services:
 
   kafka:
     image: bitnami/kafka:4.0.0
+    container_name: kafka
+    ports:
+      - 9092:9092
+      - 29092:29092
     environment:
       - KAFKA_CFG_NODE_ID=1
       - KAFKA_CFG_BROKER_ID=1
